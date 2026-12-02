@@ -1,0 +1,473 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796247025581,118,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-7,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,118
+1796247025593,106,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-77,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,106
+1796247025586,113,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-82,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,113
+1796247025593,106,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-63,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,106
+1796247025586,113,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-6,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,113
+1796247025578,121,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-60,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,121
+1796247025581,118,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-34,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,118
+1796247025621,78,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-40,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,78
+1796247025579,120,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-54,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,120
+1796247025581,116,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-22,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,116
+1796247025589,110,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-2,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,109
+1796247025589,110,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-57,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,109
+1796247025588,110,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-59,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,110
+1796247025602,96,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-12,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,96
+1796247025581,117,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-9,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,117
+1796247025602,96,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-67,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,96
+1796247025589,109,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-66,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,109
+1796247025581,117,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-93,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,117
+1796247025590,108,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-39,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,108
+1796247025579,119,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-56,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,119
+1796247025581,117,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-92,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,117
+1796247025590,108,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-13,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,108
+1796247025588,110,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-72,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,110
+1796247025590,108,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-75,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,108
+1796247025622,76,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-5,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,76
+1796247025621,77,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-53,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,76
+1796247025589,108,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,108
+1796247025578,121,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,121
+1796247025803,79,GET /books/{id},Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/books/95,0,0,79
+1796247025918,12,GET /books/{id},Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/books/7,0,0,12
+1796247025919,14,GET /members,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/members,0,0,14
+1796247025934,3,GET /members,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/members,0,0,3
+1796247025935,3,GET /loans/overdue,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/loans/overdue,0,0,3
+1796247025941,2,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,2
+1796247025939,5,GET /loans/overdue,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/loans/overdue,0,0,5
+1796247025944,3,GET /books/{id},Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/books/101,0,0,2
+1796247025949,1,GET /members,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/members,0,0,1
+1796247025945,2,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,2
+1796247025954,1,GET /loans/overdue,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/loans/overdue,0,0,0
+1796247025955,1,GET /books/{id},Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/books/102,0,0,1
+1796247025958,1,GET /members,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/members,0,0,1
+1796247025958,3,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,2
+1796247025960,4,GET /loans/overdue,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/loans/overdue,0,0,3
+1796247025961,4,GET /books/{id},Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/books/103,0,0,4
+1796247025966,1,GET /members,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/members,0,0,1
+1796247025966,2,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,2
+1796247025968,1,GET /loans/overdue,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/loans/overdue,0,0,1
+1796247025970,1,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,1
+1796247025969,2,GET /books/{id},Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/books/104,0,0,2
+1796247025973,1,GET /members,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/members,0,0,1
+1796247025973,2,GET /books/{id},Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/books/105,0,0,2
+1796247025987,4,GET /loans/overdue,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/loans/overdue,0,0,4
+1796247025990,3,GET /members,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/members,0,0,3
+1796247025993,2,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,2
+1796247025994,1,GET /loans/overdue,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/loans/overdue,0,0,1
+1796247025996,2,GET /books/{id},Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/books/106,0,0,2
+1796247025997,2,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,2
+1796247025998,2,GET /members,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/members,0,0,2
+1796247026000,1,GET /books/{id},Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/books/107,0,0,1
+1796247026002,1,GET /loans/overdue,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/loans/overdue,0,0,1
+1796247026004,1,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,1
+1796247026003,4,GET /members,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/members,0,0,4
+1796247026006,2,GET /books/{id},Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/books/108,0,0,2
+1796247026008,1,GET /loans/overdue,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/loans/overdue,0,0,1
+1796247026011,4,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,4
+1796247026009,6,GET /members,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/members,0,0,6
+1796247026016,1,GET /books/{id},Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/books/109,0,0,1
+1796247026016,1,GET /loans/overdue,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/loans/overdue,0,0,1
+1796247026018,1,GET /members,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/members,0,0,1
+1796247026019,2,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,2
+1796247026020,2,GET /loans/overdue,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/loans/overdue,0,0,1
+1796247026021,2,GET /books/{id},Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/books/110,0,0,2
+1796247026024,1,GET /members,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/members,0,0,1
+1796247026022,4,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,4
+1796247026026,1,GET /loans/overdue,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/loans/overdue,0,0,1
+1796247026028,1,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,1
+1796247026028,2,GET /books/{id},Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/books/111,0,0,2
+1796247026031,0,GET /members,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/members,0,0,0
+1796247026030,5,GET /books/{id},Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/books/112,0,0,5
+1796247026033,6,GET /loans/overdue,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/loans/overdue,0,0,5
+1796247026036,3,GET /members,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/members,0,0,3
+1796247026039,1,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,1
+1796247026039,1,GET /loans/overdue,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/loans/overdue,0,0,1
+1796247026041,1,GET /books/{id},Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/books/113,0,0,1
+1796247026043,1,GET /members,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/members,0,0,1
+1796247026043,1,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,1
+1796247026046,2,GET /books/{id},Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/books/114,0,0,2
+1796247026046,2,GET /loans/overdue,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/loans/overdue,0,0,2
+1796247026049,1,GET /members,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/members,0,0,1
+1796247026049,1,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,1
+1796247026051,1,GET /loans/overdue,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/loans/overdue,0,0,1
+1796247026051,1,GET /books/{id},Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/books/115,0,0,1
+1796247026053,2,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,2
+1796247026055,5,GET /members,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/members,0,0,3
+1796247026060,1,GET /books/{id},Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/books/116,0,0,1
+1796247026063,2,GET /members,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/members,0,0,1
+1796247026066,2,GET /loans/overdue,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/loans/overdue,0,0,1
+1796247026069,2,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,2
+1796247026065,7,GET /loans/overdue,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/loans/overdue,0,0,7
+1796247026072,1,GET /books/{id},Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/books/117,0,0,1
+1796247026073,1,GET /books,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/books,0,0,1
+1796247026075,1,GET /members,Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-83,text,false,,2595,0,100,100,http://127.0.0.1:7070/members,0,0,1
+1796247026075,2,GET /books/{id},Non HTTP response code: org.apache.http.conn.HttpHostConnectException,Non HTTP response message: Connect to 127.0.0.1:7070 [/127.0.0.1] failed: Connection refused: connect,REST readers 1-20,text,false,,2595,0,100,100,http://127.0.0.1:7070/books/118,0,0,2
+1796247025808,296,GET /books/{id},200,OK,REST readers 1-13,text,true,,216,150,100,100,http://127.0.0.1:7070/books/12,296,0,50
+1796247025807,298,GET /books/{id},200,OK,REST readers 1-75,text,true,,213,149,100,100,http://127.0.0.1:7070/books/5,298,0,51
+1796247025825,281,GET /books/{id},200,OK,REST readers 1-2,text,true,,216,150,100,100,http://127.0.0.1:7070/books/46,281,0,3
+1796247025807,299,GET /books/{id},200,OK,REST readers 1-72,text,true,,216,150,100,100,http://127.0.0.1:7070/books/90,299,0,51
+1796247025812,292,GET /books/{id},200,OK,REST readers 1-92,text,true,,216,150,100,100,http://127.0.0.1:7070/books/55,292,0,48
+1796247025822,282,GET /books/{id},200,OK,REST readers 1-57,text,true,,216,150,100,100,http://127.0.0.1:7070/books/25,282,0,2
+1796247025804,300,GET /books/{id},200,OK,REST readers 1-5,text,true,,216,150,100,100,http://127.0.0.1:7070/books/20,300,0,51
+1796247025826,278,GET /books/{id},200,OK,REST readers 1-22,text,true,,216,150,100,100,http://127.0.0.1:7070/books/97,278,0,1
+1796247025826,283,GET /books/{id},200,OK,REST readers 1-40,text,true,,216,150,100,100,http://127.0.0.1:7070/books/92,283,0,2
+1796247025817,294,GET /books/{id},200,OK,REST readers 1-66,text,true,,216,150,100,100,http://127.0.0.1:7070/books/82,294,0,45
+1796247025821,293,GET /books/{id},200,OK,REST readers 1-59,text,true,,216,150,100,100,http://127.0.0.1:7070/books/53,293,0,43
+1796247025825,295,GET /books/{id},200,OK,REST readers 1-54,text,true,,216,150,100,100,http://127.0.0.1:7070/books/21,295,0,6
+1796247025834,286,GET /books/{id},200,OK,REST readers 1-6,text,true,,216,150,100,100,http://127.0.0.1:7070/books/71,286,0,6
+1796247025830,292,GET /books/{id},200,OK,REST readers 1-34,text,true,,216,150,100,100,http://127.0.0.1:7070/books/84,292,0,8
+1796247025832,293,GET /books/{id},200,OK,REST readers 1-60,text,true,,216,150,100,100,http://127.0.0.1:7070/books/31,293,0,5
+1796247025842,287,GET /books/{id},200,OK,REST readers 1-82,text,true,,216,150,100,100,http://127.0.0.1:7070/books/85,286,0,23
+1796247025814,317,GET /books/{id},200,OK,REST readers 1-56,text,true,,216,150,100,100,http://127.0.0.1:7070/books/41,317,0,49
+1796247025843,290,GET /books/{id},200,OK,REST readers 1-77,text,true,,216,150,100,100,http://127.0.0.1:7070/books/30,290,0,22
+1796247025832,304,GET /books/{id},200,OK,REST readers 1-63,text,true,,216,150,100,100,http://127.0.0.1:7070/books/87,304,0,7
+1796247025803,338,GET /books/{id},200,OK,REST readers 1-7,text,true,,216,150,100,100,http://127.0.0.1:7070/books/29,338,0,54
+1796247025816,329,GET /books/{id},200,OK,REST readers 1-39,text,true,,216,150,100,100,http://127.0.0.1:7070/books/98,329,0,44
+1796247025818,333,GET /books/{id},200,OK,REST readers 1-67,text,true,,216,150,100,100,http://127.0.0.1:7070/books/45,333,0,46
+1796247025820,333,GET /books/{id},200,OK,REST readers 1-12,text,true,,216,150,100,100,http://127.0.0.1:7070/books/81,333,0,43
+1796247025819,338,GET /books/{id},200,OK,REST readers 1-93,text,true,,216,150,100,100,http://127.0.0.1:7070/books/62,338,0,44
+1796247025807,351,GET /books/{id},200,OK,REST readers 1-53,text,true,,217,151,100,100,http://127.0.0.1:7070/books/100,351,0,65
+1796247025818,346,GET /books/{id},200,OK,REST readers 1-9,text,true,,216,150,100,100,http://127.0.0.1:7070/books/40,346,0,46
+1796247026146,54,GET /members,200,OK,REST readers 1-39,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,53,0,0
+1796247026154,115,GET /members,200,OK,REST readers 1-12,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,115,0,0
+1796247026105,186,GET /members,200,OK,REST readers 1-13,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,186,0,0
+1796247026108,185,GET /members,200,OK,REST readers 1-22,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,185,0,0
+1796247026107,221,GET /members,200,OK,REST readers 1-57,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,221,0,0
+1796247026107,224,GET /members,200,OK,REST readers 1-92,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,224,0,0
+1796247026165,286,GET /members,200,OK,REST readers 1-9,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,286,0,0
+1796247026136,401,GET /members,200,OK,REST readers 1-63,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,401,0,0
+1796247026112,551,GET /members,200,OK,REST readers 1-66,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,551,0,0
+1796247026106,594,GET /members,200,OK,REST readers 1-72,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,594,0,0
+1796247026123,580,GET /members,200,OK,REST readers 1-34,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,580,0,0
+1796247026121,583,GET /members,200,OK,REST readers 1-6,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,583,0,0
+1796247026121,585,GET /members,200,OK,REST readers 1-54,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,585,0,0
+1796247026115,660,GET /members,200,OK,REST readers 1-59,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,660,0,0
+1796247026106,680,GET /members,200,OK,REST readers 1-2,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,680,0,0
+1796247026157,682,GET /members,200,OK,REST readers 1-93,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,682,0,0
+1796247026133,759,GET /members,200,OK,REST readers 1-77,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,759,0,0
+1796247026105,818,GET /members,200,OK,REST readers 1-75,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,817,0,0
+1796247026107,858,GET /members,200,OK,REST readers 1-5,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,858,0,0
+1796247026110,907,GET /members,200,OK,REST readers 1-40,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,907,0,0
+1796247026132,959,GET /members,200,OK,REST readers 1-56,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,959,0,0
+1796247026141,978,GET /members,200,OK,REST readers 1-7,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,978,0,0
+1796247026152,1050,GET /members,200,OK,REST readers 1-67,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1049,0,0
+1796247026159,1047,GET /members,200,OK,REST readers 1-53,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1046,0,0
+1796247026129,1090,GET /members,200,OK,REST readers 1-82,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1090,0,0
+1796247026125,1106,GET /members,200,OK,REST readers 1-60,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1105,0,0
+1796247026079,1237,GET /members,200,OK,REST readers 1-20,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1237,0,2
+1796247025589,13306,GET /books,200,OK,REST readers 1-47,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,13298,0,92
+1796247038897,3,GET /books/{id},200,OK,REST readers 1-47,text,true,,213,149,100,100,http://127.0.0.1:7070/books/6,3,0,0
+1796247025580,13351,GET /books,200,OK,REST readers 1-55,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,13340,0,105
+1796247038933,17,GET /books/{id},200,OK,REST readers 1-55,text,true,,213,149,100,100,http://127.0.0.1:7070/books/3,17,0,0
+1796247025602,13586,GET /books,200,OK,REST readers 1-86,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,13577,0,86
+1796247039190,5,GET /books/{id},200,OK,REST readers 1-86,text,true,,216,150,100,100,http://127.0.0.1:7070/books/26,5,0,0
+1796247025592,13609,GET /books,200,OK,REST readers 1-94,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,13600,0,92
+1796247039202,9,GET /books/{id},200,OK,REST readers 1-94,text,true,,216,150,100,100,http://127.0.0.1:7070/books/75,9,0,0
+1796247025594,13707,GET /books,200,OK,REST readers 1-10,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,13700,0,96
+1796247039302,9,GET /books/{id},200,OK,REST readers 1-10,text,true,,216,150,100,100,http://127.0.0.1:7070/books/23,9,0,0
+1796247025579,13763,GET /books,200,OK,REST readers 1-85,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,13753,0,100
+1796247039343,6,GET /books/{id},200,OK,REST readers 1-85,text,true,,216,150,100,100,http://127.0.0.1:7070/books/39,6,0,0
+1796247025589,13971,GET /books,200,OK,REST readers 1-16,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,13963,0,92
+1796247039562,11,GET /books/{id},200,OK,REST readers 1-16,text,true,,216,150,100,100,http://127.0.0.1:7070/books/24,11,0,0
+1796247025622,14001,GET /books,200,OK,REST readers 1-37,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,13994,0,59
+1796247039625,9,GET /books/{id},200,OK,REST readers 1-37,text,true,,216,150,100,100,http://127.0.0.1:7070/books/52,9,0,0
+1796247025596,14094,GET /books,200,OK,REST readers 1-23,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,14086,0,94
+1796247039691,3,GET /books/{id},200,OK,REST readers 1-23,text,true,,216,150,100,100,http://127.0.0.1:7070/books/28,2,0,0
+1796247025588,14175,GET /books,200,OK,REST readers 1-48,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,14167,0,103
+1796247039764,7,GET /books/{id},200,OK,REST readers 1-48,text,true,,216,150,100,100,http://127.0.0.1:7070/books/59,7,0,0
+1796247039694,199,GET /members,200,OK,REST readers 1-23,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,199,0,0
+1796247025596,14310,GET /books,200,OK,REST readers 1-30,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,14291,0,91
+1796247039213,698,GET /members,200,OK,REST readers 1-94,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,697,0,0
+1796247039908,4,GET /books/{id},200,OK,REST readers 1-30,text,true,,216,150,100,100,http://127.0.0.1:7070/books/73,4,0,0
+1796247025579,14345,GET /books,200,OK,REST readers 1-80,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,14322,0,101
+1796247039912,21,GET /members,200,OK,REST readers 1-30,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,20,0,0
+1796247039925,18,GET /books/{id},200,OK,REST readers 1-80,text,true,,216,150,100,100,http://127.0.0.1:7070/books/64,18,0,0
+1796247025594,14361,GET /books,200,OK,REST readers 1-52,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,14351,0,97
+1796247039957,7,GET /books/{id},200,OK,REST readers 1-52,text,true,,216,150,100,100,http://127.0.0.1:7070/books/56,6,0,0
+1796247039943,60,GET /members,200,OK,REST readers 1-80,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,60,0,0
+1796247039635,370,GET /members,200,OK,REST readers 1-37,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,370,0,0
+1796247025595,14413,GET /books,200,OK,REST readers 1-14,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,14404,0,95
+1796247025578,14430,GET /books,200,OK,REST readers 1-99,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,14421,0,106
+1796247040010,11,GET /books/{id},200,OK,REST readers 1-99,text,true,,216,150,100,100,http://127.0.0.1:7070/books/74,11,0,0
+1796247040010,12,GET /books/{id},200,OK,REST readers 1-14,text,true,,216,150,100,100,http://127.0.0.1:7070/books/93,12,0,0
+1796247038901,1124,GET /members,200,OK,REST readers 1-47,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1124,0,0
+1796247039311,723,GET /members,200,OK,REST readers 1-10,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,723,0,0
+1796247025589,14459,GET /books,200,OK,REST readers 1-31,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,14449,0,91
+1796247040049,3,GET /books/{id},200,OK,REST readers 1-31,text,true,,216,150,100,100,http://127.0.0.1:7070/books/70,3,0,0
+1796247025622,14454,GET /books,200,OK,REST readers 1-35,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,14447,0,57
+1796247040078,19,GET /books/{id},200,OK,REST readers 1-35,text,true,,213,149,100,100,http://127.0.0.1:7070/books/8,19,0,0
+1796247025581,14515,GET /books,200,OK,REST readers 1-96,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,14507,0,109
+1796247038951,1149,GET /members,200,OK,REST readers 1-55,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1149,0,0
+1796247040100,1,GET /books/{id},200,OK,REST readers 1-96,text,true,,213,149,100,100,http://127.0.0.1:7070/books/9,1,0,0
+1796247025596,14522,GET /books,200,OK,REST readers 1-81,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,14515,0,97
+1796247040119,6,GET /books/{id},200,OK,REST readers 1-81,text,true,,216,150,100,100,http://127.0.0.1:7070/books/65,6,0,0
+1796247025590,14678,GET /books,200,OK,REST readers 1-45,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,14670,0,95
+1796247039196,1074,GET /members,200,OK,REST readers 1-86,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1074,0,0
+1796247040269,7,GET /books/{id},200,OK,REST readers 1-45,text,true,,216,150,100,100,http://127.0.0.1:7070/books/68,7,0,0
+1796247025594,14708,GET /books,200,OK,REST readers 1-29,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,14699,0,94
+1796247025589,14725,GET /books,200,OK,REST readers 1-71,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,14715,0,96
+1796247040303,14,GET /books/{id},200,OK,REST readers 1-29,text,true,,216,150,100,100,http://127.0.0.1:7070/books/99,14,0,0
+1796247040315,5,GET /books/{id},200,OK,REST readers 1-71,text,true,,216,150,100,100,http://127.0.0.1:7070/books/49,5,0,0
+1796247039350,1001,GET /members,200,OK,REST readers 1-85,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1001,0,0
+1796247025579,14798,GET /books,200,OK,REST readers 1-91,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,14790,0,108
+1796247040378,12,GET /books/{id},200,OK,REST readers 1-91,text,true,,216,150,100,100,http://127.0.0.1:7070/books/10,12,0,0
+1796247025603,14811,GET /books,200,OK,REST readers 1-87,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,14804,0,77
+1796247040416,6,GET /books/{id},200,OK,REST readers 1-87,text,true,,216,150,100,100,http://127.0.0.1:7070/books/51,6,0,0
+1796247025592,14927,GET /books,200,OK,REST readers 1-32,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,14920,0,99
+1796247040521,11,GET /books/{id},200,OK,REST readers 1-32,text,true,,216,150,100,100,http://127.0.0.1:7070/books/67,11,0,0
+1796247025602,15013,GET /books,200,OK,REST readers 1-38,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,15004,0,85
+1796247025588,15036,GET /books,200,OK,REST readers 1-28,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,15027,0,92
+1796247040617,10,GET /books/{id},200,OK,REST readers 1-38,text,true,,216,150,100,100,http://127.0.0.1:7070/books/15,10,0,0
+1796247040626,11,GET /books/{id},200,OK,REST readers 1-28,text,true,,216,150,100,100,http://127.0.0.1:7070/books/16,11,0,0
+1796247039771,933,GET /members,200,OK,REST readers 1-48,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,932,0,0
+1796247025586,15169,GET /books,200,OK,REST readers 1-11,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,15161,0,102
+1796247040757,1,GET /books/{id},200,OK,REST readers 1-11,text,true,,216,150,100,100,http://127.0.0.1:7070/books/14,1,0,0
+1796247025590,15206,GET /books,200,OK,REST readers 1-49,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,15192,0,99
+1796247025589,15219,GET /books,200,OK,REST readers 1-24,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,15212,0,101
+1796247040809,4,GET /books/{id},200,OK,REST readers 1-24,text,true,,216,150,100,100,http://127.0.0.1:7070/books/11,4,0,0
+1796247040797,19,GET /books/{id},200,OK,REST readers 1-49,text,true,,216,150,100,100,http://127.0.0.1:7070/books/79,19,0,0
+1796247025621,15229,GET /books,200,OK,REST readers 1-88,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,15188,0,59
+1796247040852,9,GET /books/{id},200,OK,REST readers 1-88,text,true,,216,150,100,100,http://127.0.0.1:7070/books/43,9,0,0
+1796247025580,15289,GET /books,200,OK,REST readers 1-36,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,15279,0,120
+1796247040870,4,GET /books/{id},200,OK,REST readers 1-36,text,true,,213,149,100,100,http://127.0.0.1:7070/books/4,3,0,0
+1796247039573,1310,GET /members,200,OK,REST readers 1-16,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1303,0,0
+1796247025589,15410,GET /books,200,OK,REST readers 1-43,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,15404,0,103
+1796247040125,881,GET /members,200,OK,REST readers 1-81,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,881,0,0
+1796247041000,8,GET /books/{id},200,OK,REST readers 1-43,text,true,,216,150,100,100,http://127.0.0.1:7070/books/57,8,0,0
+1796247040023,1090,GET /members,200,OK,REST readers 1-14,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1090,0,0
+1796247039964,1222,GET /members,200,OK,REST readers 1-52,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1221,0,0
+1796247040321,874,GET /members,200,OK,REST readers 1-71,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,874,0,0
+1796247040021,1211,GET /members,200,OK,REST readers 1-99,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1211,0,0
+1796247025586,15738,GET /books,200,OK,REST readers 1-26,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,15732,0,105
+1796247040097,1229,GET /members,200,OK,REST readers 1-35,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1229,0,0
+1796247041325,13,GET /books/{id},200,OK,REST readers 1-26,text,true,,216,150,100,100,http://127.0.0.1:7070/books/83,13,0,0
+1796247040390,950,GET /members,200,OK,REST readers 1-91,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,950,0,0
+1796247025588,15783,GET /books,200,OK,REST readers 1-33,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,15769,0,92
+1796247041372,1,GET /books/{id},200,OK,REST readers 1-33,text,true,,216,150,100,100,http://127.0.0.1:7070/books/13,1,0,0
+1796247040816,565,GET /members,200,OK,REST readers 1-49,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,565,0,0
+1796247040637,751,GET /members,200,OK,REST readers 1-28,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,751,0,0
+1796247025592,15805,GET /books,200,OK,REST readers 1-98,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,15793,0,97
+1796247025597,15832,GET /books,200,OK,REST readers 1-68,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,15813,0,95
+1796247040053,1382,GET /members,200,OK,REST readers 1-31,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1382,0,0
+1796247041399,46,GET /books/{id},200,OK,REST readers 1-98,text,true,,216,150,100,100,http://127.0.0.1:7070/books/22,46,0,0
+1796247041430,18,GET /books/{id},200,OK,REST readers 1-68,text,true,,216,150,100,100,http://127.0.0.1:7070/books/47,18,0,0
+1796247040102,1348,GET /members,200,OK,REST readers 1-96,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1347,0,0
+1796247025597,15861,GET /books,200,OK,REST readers 1-78,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,15842,0,95
+1796247041459,6,GET /books/{id},200,OK,REST readers 1-78,text,true,,216,150,100,100,http://127.0.0.1:7070/books/96,6,0,0
+1796247040758,714,GET /members,200,OK,REST readers 1-11,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,714,0,0
+1796247025579,15896,GET /books,200,OK,REST readers 1-4,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,15887,0,114
+1796247040317,1166,GET /members,200,OK,REST readers 1-29,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1166,0,0
+1796247041476,7,GET /books/{id},200,OK,REST readers 1-4,text,true,,216,150,100,100,http://127.0.0.1:7070/books/54,7,0,0
+1796247025601,15883,GET /books,200,OK,REST readers 1-17,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,15869,0,91
+1796247041485,21,GET /books/{id},200,OK,REST readers 1-17,text,true,,216,150,100,100,http://127.0.0.1:7070/books/91,21,0,0
+1796247025622,15901,GET /books,200,OK,REST readers 1-46,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,15895,0,68
+1796247041525,6,GET /books/{id},200,OK,REST readers 1-46,text,true,,216,150,100,100,http://127.0.0.1:7070/books/78,6,0,0
+1796247025588,15993,GET /books,200,OK,REST readers 1-69,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,15986,0,101
+1796247041583,10,GET /books/{id},200,OK,REST readers 1-69,text,true,,216,150,100,100,http://127.0.0.1:7070/books/60,10,0,0
+1796247040277,1349,GET /members,200,OK,REST readers 1-45,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1349,0,0
+1796247040874,797,GET /members,200,OK,REST readers 1-36,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,797,0,0
+1796247025589,16105,GET /books,200,OK,REST readers 1-27,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,16096,0,92
+1796247041695,9,GET /books/{id},200,OK,REST readers 1-27,text,true,,216,150,100,100,http://127.0.0.1:7070/books/80,8,0,0
+1796247025580,16190,GET /books,200,OK,REST readers 1-76,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,16182,0,106
+1796247041771,16,GET /books/{id},200,OK,REST readers 1-76,text,true,,216,150,100,100,http://127.0.0.1:7070/books/44,16,0,0
+1796247041008,799,GET /members,200,OK,REST readers 1-43,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,798,0,0
+1796247025580,16241,GET /books,200,OK,REST readers 1-64,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,16232,0,103
+1796247041822,18,GET /books/{id},200,OK,REST readers 1-64,text,true,,216,150,100,100,http://127.0.0.1:7070/books/88,18,0,0
+1796247041483,361,GET /members,200,OK,REST readers 1-4,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,361,0,0
+1796247025579,16266,GET /books,200,OK,REST readers 1-61,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,16256,0,100
+1796247041846,13,GET /books/{id},200,OK,REST readers 1-61,text,true,,216,150,100,100,http://127.0.0.1:7070/books/42,13,0,0
+1796247040861,1057,GET /members,200,OK,REST readers 1-88,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1057,0,0
+1796247040532,1436,GET /members,200,OK,REST readers 1-32,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1436,0,0
+1796247041840,147,GET /members,200,OK,REST readers 1-64,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,147,0,0
+1796247040813,1194,GET /members,200,OK,REST readers 1-24,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1194,0,0
+1796247025602,16409,GET /books,200,OK,REST readers 1-89,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,16400,0,85
+1796247042012,4,GET /books/{id},200,OK,REST readers 1-89,text,true,,216,150,100,100,http://127.0.0.1:7070/books/18,4,0,0
+1796247025581,16440,GET /books,200,OK,REST readers 1-50,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,16431,0,109
+1796247042023,16,GET /books/{id},200,OK,REST readers 1-50,text,true,,216,150,100,100,http://127.0.0.1:7070/books/86,16,0,0
+1796247025621,16431,GET /books,200,OK,REST readers 1-90,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,16424,0,72
+1796247042054,13,GET /books/{id},200,OK,REST readers 1-90,text,true,,216,150,100,100,http://127.0.0.1:7070/books/72,13,0,0
+1796247025603,16464,GET /books,200,OK,REST readers 1-8,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,16457,0,77
+1796247042068,10,GET /books/{id},200,OK,REST readers 1-8,text,true,,216,150,100,100,http://127.0.0.1:7070/books/17,10,0,0
+1796247041532,560,GET /members,200,OK,REST readers 1-46,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,560,0,0
+1796247025589,16527,GET /books,200,OK,REST readers 1-15,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,16520,0,104
+1796247025588,16530,GET /books,200,OK,REST readers 1-62,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,16520,0,105
+1796247025602,16523,GET /books,200,OK,REST readers 1-41,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,16509,0,89
+1796247042127,1,GET /books/{id},200,OK,REST readers 1-41,text,true,,216,150,100,100,http://127.0.0.1:7070/books/77,1,0,0
+1796247042119,13,GET /books/{id},200,OK,REST readers 1-62,text,true,,216,150,100,100,http://127.0.0.1:7070/books/32,13,0,0
+1796247042118,26,GET /books/{id},200,OK,REST readers 1-15,text,true,,216,150,100,100,http://127.0.0.1:7070/books/61,26,0,0
+1796247025588,16561,GET /books,200,OK,REST readers 1-18,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,16552,0,105
+1796247042150,10,GET /books/{id},200,OK,REST readers 1-18,text,true,,216,150,100,100,http://127.0.0.1:7070/books/27,10,0,0
+1796247025586,16592,GET /books,200,OK,REST readers 1-58,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,16581,0,105
+1796247025588,16592,GET /books,200,OK,REST readers 1-42,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,16579,0,93
+1796247042181,6,GET /books/{id},200,OK,REST readers 1-42,text,true,,216,150,100,100,http://127.0.0.1:7070/books/66,5,0,0
+1796247042180,10,GET /books/{id},200,OK,REST readers 1-58,text,true,,213,149,100,100,http://127.0.0.1:7070/books/1,10,0,0
+1796247040423,1780,GET /members,200,OK,REST readers 1-87,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1780,0,0
+1796247025580,16657,GET /books,200,OK,REST readers 1-70,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,16649,0,113
+1796247042239,18,GET /books/{id},200,OK,REST readers 1-70,text,true,,216,150,100,100,http://127.0.0.1:7070/books/50,18,0,0
+1796247042145,201,GET /members,200,OK,REST readers 1-15,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,201,0,0
+1796247041375,984,GET /members,200,OK,REST readers 1-33,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,983,0,0
+1796247040627,1784,GET /members,200,OK,REST readers 1-38,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1784,0,0
+1796247025581,16956,GET /books,200,OK,REST readers 1-3,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,16948,0,110
+1796247041788,753,GET /members,200,OK,REST readers 1-76,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,753,0,0
+1796247042128,425,GET /members,200,OK,REST readers 1-41,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,425,0,0
+1796247042538,24,GET /books/{id},200,OK,REST readers 1-3,text,true,,216,150,100,100,http://127.0.0.1:7070/books/48,24,0,0
+1796247025588,16984,GET /books,200,OK,REST readers 1-79,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,16976,0,103
+1796247041338,1250,GET /members,200,OK,REST readers 1-26,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1249,0,0
+1796247042574,17,GET /books/{id},200,OK,REST readers 1-79,text,true,,216,150,100,100,http://127.0.0.1:7070/books/58,17,0,0
+1796247041466,1195,GET /members,200,OK,REST readers 1-78,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1195,0,0
+1796247041507,1240,GET /members,200,OK,REST readers 1-17,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1240,0,0
+1796247025585,17232,GET /books,200,OK,REST readers 1-73,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,17226,0,107
+1796247042819,11,GET /books/{id},200,OK,REST readers 1-73,text,true,,216,150,100,100,http://127.0.0.1:7070/books/33,11,0,0
+1796247025591,17251,GET /books,200,OK,REST readers 1-21,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,17243,0,94
+1796247042843,12,GET /books/{id},200,OK,REST readers 1-21,text,true,,216,150,100,100,http://127.0.0.1:7070/books/34,12,0,0
+1796247041860,1004,GET /members,200,OK,REST readers 1-61,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1004,0,0
+1796247025597,17288,GET /books,200,OK,REST readers 1-19,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,17280,0,109
+1796247042887,4,GET /books/{id},200,OK,REST readers 1-19,text,true,,216,150,100,100,http://127.0.0.1:7070/books/38,4,0,0
+1796247041446,1451,GET /members,200,OK,REST readers 1-98,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1451,0,0
+1796247042562,421,GET /members,200,OK,REST readers 1-3,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,421,0,0
+1796247042039,946,GET /members,200,OK,REST readers 1-50,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,946,0,0
+1796247042016,1078,GET /members,200,OK,REST readers 1-89,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1078,0,0
+1796247025601,17549,GET /books,200,OK,REST readers 1-95,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,17534,0,90
+1796247043152,1,GET /books/{id},200,OK,REST readers 1-95,text,true,,216,150,100,100,http://127.0.0.1:7070/books/37,1,0,0
+1796247025581,17724,GET /books,200,OK,REST readers 1-100,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,17716,0,100
+1796247043307,17,GET /books/{id},200,OK,REST readers 1-100,text,true,,216,150,100,100,http://127.0.0.1:7070/books/19,17,0,0
+1796247042830,632,GET /members,200,OK,REST readers 1-73,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,632,0,0
+1796247042257,1207,GET /members,200,OK,REST readers 1-70,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1207,0,0
+1796247025579,17889,GET /books,200,OK,REST readers 1-1,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,17879,0,112
+1796247043470,1,GET /books/{id},200,OK,REST readers 1-1,text,true,,216,150,100,100,http://127.0.0.1:7070/books/76,1,0,0
+1796247042068,1404,GET /members,200,OK,REST readers 1-90,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1403,0,0
+1796247042078,1436,GET /members,200,OK,REST readers 1-8,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1436,0,0
+1796247042187,1328,GET /members,200,OK,REST readers 1-42,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1327,0,0
+1796247042190,1327,GET /members,200,OK,REST readers 1-58,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1327,0,0
+1796247043324,230,GET /members,200,OK,REST readers 1-100,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,229,0,0
+1796247041704,1873,GET /members,200,OK,REST readers 1-27,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1872,0,0
+1796247025600,18022,GET /books,200,OK,REST readers 1-84,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,18010,0,85
+1796247041448,2183,GET /members,200,OK,REST readers 1-68,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,2183,0,0
+1796247043624,14,GET /books/{id},200,OK,REST readers 1-84,text,true,,216,150,100,100,http://127.0.0.1:7070/books/36,14,0,0
+1796247041593,2088,GET /members,200,OK,REST readers 1-69,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,2088,0,0
+1796247025589,18174,GET /books,200,OK,REST readers 1-65,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,18168,0,101
+1796247043764,3,GET /books/{id},200,OK,REST readers 1-65,text,true,,216,150,100,100,http://127.0.0.1:7070/books/89,3,0,0
+1796247025586,18303,GET /books,200,OK,REST readers 1-74,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,18292,0,106
+1796247043890,5,GET /books/{id},200,OK,REST readers 1-74,text,true,,216,150,100,100,http://127.0.0.1:7070/books/69,5,0,0
+1796247025622,18279,GET /books,200,OK,REST readers 1-97,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,18272,0,61
+1796247043903,2,GET /books/{id},200,OK,REST readers 1-97,text,true,,216,150,100,100,http://127.0.0.1:7070/books/35,2,0,0
+1796247043472,462,GET /members,200,OK,REST readers 1-1,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,462,0,0
+1796247042160,1777,GET /members,200,OK,REST readers 1-18,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1776,0,0
+1796247042891,1137,GET /members,200,OK,REST readers 1-19,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1137,0,0
+1796247042855,1287,GET /members,200,OK,REST readers 1-21,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1287,0,0
+1796247042133,2010,GET /members,200,OK,REST readers 1-62,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,2010,0,0
+1796247043153,1167,GET /members,200,OK,REST readers 1-95,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1167,0,0
+1796247025581,18758,GET /books,200,OK,REST readers 1-25,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,18748,0,105
+1796247044341,17,GET /books/{id},200,OK,REST readers 1-25,text,true,,216,150,100,100,http://127.0.0.1:7070/books/94,17,0,0
+1796247025599,18814,GET /books,200,OK,REST readers 1-44,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,18803,0,94
+1796247044414,2,GET /books/{id},200,OK,REST readers 1-44,text,true,,213,149,100,100,http://127.0.0.1:7070/books/2,2,0,0
+1796247042591,1851,GET /members,200,OK,REST readers 1-79,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1850,0,0
+1796247044416,404,GET /members,200,OK,REST readers 1-44,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,404,0,0
+1796247043638,1747,GET /members,200,OK,REST readers 1-84,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,1747,0,0
+1796247025590,20279,GET /books,200,OK,REST readers 1-51,text,true,,83057,147,100,100,http://127.0.0.1:7070/books,20273,0,102
+1796247045871,15,GET /books/{id},200,OK,REST readers 1-51,text,true,,216,150,100,100,http://127.0.0.1:7070/books/63,15,0,0
+1796247043905,2051,GET /members,200,OK,REST readers 1-97,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,2051,0,0
+1796247043895,2089,GET /members,200,OK,REST readers 1-74,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,2089,0,0
+1796247043768,2426,GET /members,200,OK,REST readers 1-65,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,2425,0,0
+1796247044358,2344,GET /members,200,OK,REST readers 1-25,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,2344,0,0
+1796247045887,2675,GET /members,200,OK,REST readers 1-51,text,true,,7986,149,100,100,http://127.0.0.1:7070/members,2675,0,0
+1796247027120,78014,GET /loans/overdue,200,OK,REST readers 1-7,text,true,,21305,155,100,100,http://127.0.0.1:7070/loans/overdue,78013,0,0
+1796247026840,80179,GET /loans/overdue,200,OK,REST readers 1-93,text,true,,21305,155,99,99,http://127.0.0.1:7070/loans/overdue,80179,0,0
+1796247026269,82319,GET /loans/overdue,200,OK,REST readers 1-12,text,true,,21305,155,98,98,http://127.0.0.1:7070/loans/overdue,82319,0,0
+1796247026538,82373,GET /loans/overdue,200,OK,REST readers 1-63,text,true,,21305,155,97,97,http://127.0.0.1:7070/loans/overdue,82372,0,0
+1796247026892,82437,GET /loans/overdue,200,OK,REST readers 1-77,text,true,,21305,155,96,96,http://127.0.0.1:7070/loans/overdue,82437,0,0
+1796247027202,82133,GET /loans/overdue,200,OK,REST readers 1-67,text,true,,21305,155,95,95,http://127.0.0.1:7070/loans/overdue,82133,0,0
+1796247027231,83456,GET /loans/overdue,200,OK,REST readers 1-60,text,true,,21305,155,94,94,http://127.0.0.1:7070/loans/overdue,83456,0,0
+1796247026663,84128,GET /loans/overdue,200,OK,REST readers 1-66,text,true,,21305,155,93,93,http://127.0.0.1:7070/loans/overdue,84127,0,0
+1796247027018,84213,GET /loans/overdue,200,OK,REST readers 1-40,text,true,,21305,155,92,92,http://127.0.0.1:7070/loans/overdue,84212,0,0
+1796247026923,84596,GET /loans/overdue,200,OK,REST readers 1-75,text,true,,21305,155,91,91,http://127.0.0.1:7070/loans/overdue,84592,0,0
+1796247027206,84404,GET /loans/overdue,200,OK,REST readers 1-53,text,true,,21305,155,90,90,http://127.0.0.1:7070/loans/overdue,84404,0,0
+1796247027316,84574,GET /loans/overdue,200,OK,REST readers 1-20,text,true,,21305,155,89,89,http://127.0.0.1:7070/loans/overdue,84573,0,0
+1796247026787,85309,GET /loans/overdue,200,OK,REST readers 1-2,text,true,,21305,155,88,88,http://127.0.0.1:7070/loans/overdue,85308,0,0
+1796247026329,86240,GET /loans/overdue,200,OK,REST readers 1-57,text,true,,21305,155,87,87,http://127.0.0.1:7070/loans/overdue,86240,0,0
+1796247027220,85473,GET /loans/overdue,200,OK,REST readers 1-82,text,true,,21305,155,86,86,http://127.0.0.1:7070/loans/overdue,85472,0,0
+1796247026332,86640,GET /loans/overdue,200,OK,REST readers 1-92,text,true,,21305,155,85,85,http://127.0.0.1:7070/loans/overdue,86639,0,0
+1796247026707,86509,GET /loans/overdue,200,OK,REST readers 1-54,text,true,,21305,155,84,84,http://127.0.0.1:7070/loans/overdue,86508,0,0
+1796247026965,86291,GET /loans/overdue,200,OK,REST readers 1-5,text,true,,21305,155,83,83,http://127.0.0.1:7070/loans/overdue,86291,0,0
+1796247026704,86973,GET /loans/overdue,200,OK,REST readers 1-6,text,true,,21305,155,82,82,http://127.0.0.1:7070/loans/overdue,86972,0,0
+1796247026076,87933,GET /loans/overdue,200,OK,REST readers 1-83,text,true,,21305,155,81,81,http://127.0.0.1:7070/loans/overdue,87932,0,1
+1796247026704,87365,GET /loans/overdue,200,OK,REST readers 1-34,text,true,,21305,155,80,80,http://127.0.0.1:7070/loans/overdue,87365,0,0
+1796247026291,88244,GET /loans/overdue,200,OK,REST readers 1-13,text,true,,21305,155,79,79,http://127.0.0.1:7070/loans/overdue,88243,0,0
+1796247027091,87509,GET /loans/overdue,200,OK,REST readers 1-56,text,true,,21305,155,78,78,http://127.0.0.1:7070/loans/overdue,87508,0,0
+1796247026452,88301,GET /loans/overdue,200,OK,REST readers 1-9,text,true,,21305,155,77,77,http://127.0.0.1:7070/loans/overdue,88300,0,0
+1796247026293,88607,GET /loans/overdue,200,OK,REST readers 1-22,text,true,,21305,155,76,76,http://127.0.0.1:7070/loans/overdue,88606,0,0
+1796247026701,88207,GET /loans/overdue,200,OK,REST readers 1-72,text,true,,21305,155,75,75,http://127.0.0.1:7070/loans/overdue,88206,0,0
+1796247026776,88635,GET /loans/overdue,200,OK,REST readers 1-59,text,true,,21305,155,74,74,http://127.0.0.1:7070/loans/overdue,88635,0,0
+1796247026201,89637,GET /loans/overdue,200,OK,REST readers 1-39,text,true,,21305,155,73,73,http://127.0.0.1:7070/loans/overdue,89637,0,0
+1796247040883,81678,GET /loans/overdue,200,OK,REST readers 1-16,text,true,,21305,155,72,72,http://127.0.0.1:7070/loans/overdue,81678,0,0
+1796247040025,83140,GET /loans/overdue,200,OK,REST readers 1-47,text,true,,21305,155,71,71,http://127.0.0.1:7070/loans/overdue,83139,0,0
+1796247040704,82849,GET /loans/overdue,200,OK,REST readers 1-48,text,true,,21305,155,70,70,http://127.0.0.1:7070/loans/overdue,82848,0,0
+1796247042092,84058,GET /loans/overdue,200,OK,REST readers 1-46,text,true,,21305,155,69,69,http://127.0.0.1:7070/loans/overdue,84057,0,0
+1796247040100,86142,GET /loans/overdue,200,OK,REST readers 1-55,text,true,,21305,155,68,68,http://127.0.0.1:7070/loans/overdue,86141,0,0
+1796247042007,84463,GET /loans/overdue,200,OK,REST readers 1-24,text,true,,21305,155,67,67,http://127.0.0.1:7070/loans/overdue,84462,0,0
+1796247039894,87058,GET /loans/overdue,200,OK,REST readers 1-23,text,true,,21305,155,66,66,http://127.0.0.1:7070/loans/overdue,87058,0,0
+1796247041006,86309,GET /loans/overdue,200,OK,REST readers 1-81,text,true,,21305,155,65,65,http://127.0.0.1:7070/loans/overdue,86308,0,0
+1796247040351,87025,GET /loans/overdue,200,OK,REST readers 1-85,text,true,,21305,155,64,64,http://127.0.0.1:7070/loans/overdue,87024,0,0
+1796247039934,87507,GET /loans/overdue,200,OK,REST readers 1-30,text,true,,21305,155,63,63,http://127.0.0.1:7070/loans/overdue,87507,0,0
+1796247041186,86377,GET /loans/overdue,200,OK,REST readers 1-52,text,true,,21305,155,62,62,http://127.0.0.1:7070/loans/overdue,86377,0,0
+1796247041196,86406,GET /loans/overdue,200,OK,REST readers 1-71,text,true,,21305,155,61,61,http://127.0.0.1:7070/loans/overdue,86405,0,0
+1796247041450,86228,GET /loans/overdue,200,OK,REST readers 1-96,text,true,,21305,155,60,60,http://127.0.0.1:7070/loans/overdue,86227,0,0
+1796247041672,86137,GET /loans/overdue,200,OK,REST readers 1-36,text,true,,21305,155,59,59,http://127.0.0.1:7070/loans/overdue,86136,0,0
+1796247041381,86462,GET /loans/overdue,200,OK,REST readers 1-49,text,true,,21305,155,58,58,http://127.0.0.1:7070/loans/overdue,86461,0,0
+1796247040035,87851,GET /loans/overdue,200,OK,REST readers 1-10,text,true,,21305,155,57,57,http://127.0.0.1:7070/loans/overdue,87851,0,0
+1796247041626,86260,GET /loans/overdue,200,OK,REST readers 1-45,text,true,,21305,155,57,57,http://127.0.0.1:7070/loans/overdue,86260,0,0
+1796247041114,86798,GET /loans/overdue,200,OK,REST readers 1-14,text,true,,21305,155,55,55,http://127.0.0.1:7070/loans/overdue,86798,0,0
+1796247041807,86275,GET /loans/overdue,200,OK,REST readers 1-43,text,true,,21305,155,54,54,http://127.0.0.1:7070/loans/overdue,86275,0,0
+1796247040271,87819,GET /loans/overdue,200,OK,REST readers 1-86,text,true,,21305,155,53,53,http://127.0.0.1:7070/loans/overdue,87819,0,0
+1796247041472,86675,GET /loans/overdue,200,OK,REST readers 1-11,text,true,,21305,155,52,52,http://127.0.0.1:7070/loans/overdue,86674,0,0
+1796247040005,88415,GET /loans/overdue,200,OK,REST readers 1-37,text,true,,21305,155,51,51,http://127.0.0.1:7070/loans/overdue,88414,0,0
+1796247041483,87045,GET /loans/overdue,200,OK,REST readers 1-29,text,true,,21305,155,50,50,http://127.0.0.1:7070/loans/overdue,87045,0,0
+1796247040004,88598,GET /loans/overdue,200,OK,REST readers 1-80,text,true,,21305,155,49,49,http://127.0.0.1:7070/loans/overdue,88597,0,0
+1796247043464,85143,GET /loans/overdue,200,OK,REST readers 1-70,text,true,,21305,155,48,48,http://127.0.0.1:7070/loans/overdue,85142,0,0
+1796247039911,88730,GET /loans/overdue,200,OK,REST readers 1-94,text,true,,21305,155,47,47,http://127.0.0.1:7070/loans/overdue,88730,0,0
+1796247043517,85135,GET /loans/overdue,200,OK,REST readers 1-58,text,true,,21305,155,46,46,http://127.0.0.1:7070/loans/overdue,85134,0,0
+1796247043681,85015,GET /loans/overdue,200,OK,REST readers 1-69,text,true,,21305,155,45,45,http://127.0.0.1:7070/loans/overdue,85010,0,0
+1796247043937,84759,GET /loans/overdue,200,OK,REST readers 1-18,text,true,,21305,155,45,45,http://127.0.0.1:7070/loans/overdue,84755,0,0
+1796247041987,86765,GET /loans/overdue,200,OK,REST readers 1-64,text,true,,21305,155,43,43,http://127.0.0.1:7070/loans/overdue,86765,0,0
+1796247042662,86184,GET /loans/overdue,200,OK,REST readers 1-78,text,true,,21305,155,42,42,http://127.0.0.1:7070/loans/overdue,86183,0,0
+1796247043462,85393,GET /loans/overdue,200,OK,REST readers 1-73,text,true,,21305,155,41,41,http://127.0.0.1:7070/loans/overdue,85392,0,0
+1796247041233,87640,GET /loans/overdue,200,OK,REST readers 1-99,text,true,,21305,155,40,40,http://127.0.0.1:7070/loans/overdue,87640,0,0
+1796247042204,86759,GET /loans/overdue,200,OK,REST readers 1-87,text,true,,21305,155,39,39,http://127.0.0.1:7070/loans/overdue,86758,0,0
+1796247041327,87648,GET /loans/overdue,200,OK,REST readers 1-35,text,true,,21305,155,38,38,http://127.0.0.1:7070/loans/overdue,87648,0,0
+1796247041845,87153,GET /loans/overdue,200,OK,REST readers 1-4,text,true,,21305,155,37,37,http://127.0.0.1:7070/loans/overdue,87153,0,0
+1796247042986,86021,GET /loans/overdue,200,OK,REST readers 1-50,text,true,,21305,155,36,36,http://127.0.0.1:7070/loans/overdue,86020,0,0
+1796247041919,87142,GET /loans/overdue,200,OK,REST readers 1-88,text,true,,21305,155,35,35,http://127.0.0.1:7070/loans/overdue,87142,0,0
+1796247044320,84748,GET /loans/overdue,200,OK,REST readers 1-95,text,true,,21305,155,34,34,http://127.0.0.1:7070/loans/overdue,84747,0,0
+1796247041388,87734,GET /loans/overdue,200,OK,REST readers 1-28,text,true,,21305,155,33,33,http://127.0.0.1:7070/loans/overdue,87734,0,0
+1796247042411,86717,GET /loans/overdue,200,OK,REST readers 1-38,text,true,,21305,155,32,32,http://127.0.0.1:7070/loans/overdue,86717,0,0
+1796247046702,82469,GET /loans/overdue,200,OK,REST readers 1-25,text,true,,21305,155,31,31,http://127.0.0.1:7070/loans/overdue,82469,0,0
+1796247042864,86309,GET /loans/overdue,200,OK,REST readers 1-61,text,true,,21305,155,30,30,http://127.0.0.1:7070/loans/overdue,86308,0,0
+1796247041340,87844,GET /loans/overdue,200,OK,REST readers 1-91,text,true,,21305,155,29,29,http://127.0.0.1:7070/loans/overdue,87843,0,0
+1796247042983,86259,GET /loans/overdue,200,OK,REST readers 1-3,text,true,,21305,155,28,28,http://127.0.0.1:7070/loans/overdue,86259,0,0
+1796247042748,86543,GET /loans/overdue,200,OK,REST readers 1-17,text,true,,21305,155,27,27,http://127.0.0.1:7070/loans/overdue,86542,0,0
+1796247043554,85876,GET /loans/overdue,200,OK,REST readers 1-100,text,true,,21305,155,26,26,http://127.0.0.1:7070/loans/overdue,85876,0,0
+1796247042359,87087,GET /loans/overdue,200,OK,REST readers 1-33,text,true,,21305,155,25,25,http://127.0.0.1:7070/loans/overdue,87087,0,0
+1796247042553,86901,GET /loans/overdue,200,OK,REST readers 1-41,text,true,,21305,155,24,24,http://127.0.0.1:7070/loans/overdue,86901,0,0
+1796247042347,87170,GET /loans/overdue,200,OK,REST readers 1-15,text,true,,21305,155,23,23,http://127.0.0.1:7070/loans/overdue,87169,0,0
+1796247044442,85076,GET /loans/overdue,200,OK,REST readers 1-79,text,true,,21305,155,23,23,http://127.0.0.1:7070/loans/overdue,85075,0,0
+1796247044820,84704,GET /loans/overdue,200,OK,REST readers 1-44,text,true,,21305,155,21,21,http://127.0.0.1:7070/loans/overdue,84704,0,0
+1796247043577,85951,GET /loans/overdue,200,OK,REST readers 1-27,text,true,,21305,155,20,20,http://127.0.0.1:7070/loans/overdue,85951,0,0
+1796247043935,85600,GET /loans/overdue,200,OK,REST readers 1-1,text,true,,21305,155,19,19,http://127.0.0.1:7070/loans/overdue,85599,0,0
+1796247043095,86455,GET /loans/overdue,200,OK,REST readers 1-89,text,true,,21305,155,18,18,http://127.0.0.1:7070/loans/overdue,86455,0,0
+1796247041435,88125,GET /loans/overdue,200,OK,REST readers 1-31,text,true,,21305,155,17,17,http://127.0.0.1:7070/loans/overdue,88124,0,0
+1796247044143,85424,GET /loans/overdue,200,OK,REST readers 1-62,text,true,,21305,155,16,16,http://127.0.0.1:7070/loans/overdue,85423,0,0
+1796247042541,87084,GET /loans/overdue,200,OK,REST readers 1-76,text,true,,21305,155,15,15,http://127.0.0.1:7070/loans/overdue,87083,0,0
+1796247042588,87046,GET /loans/overdue,200,OK,REST readers 1-26,text,true,,21305,155,14,14,http://127.0.0.1:7070/loans/overdue,87045,0,0
+1796247045385,84259,GET /loans/overdue,200,OK,REST readers 1-84,text,true,,21305,155,13,13,http://127.0.0.1:7070/loans/overdue,84258,0,0
+1796247041968,87686,GET /loans/overdue,200,OK,REST readers 1-32,text,true,,21305,155,12,12,http://127.0.0.1:7070/loans/overdue,87686,0,0
+1796247044028,85633,GET /loans/overdue,200,OK,REST readers 1-19,text,true,,21305,155,11,11,http://127.0.0.1:7070/loans/overdue,85632,0,0
+1796247043515,86150,GET /loans/overdue,200,OK,REST readers 1-8,text,true,,21305,155,10,10,http://127.0.0.1:7070/loans/overdue,86149,0,0
+1796247045985,83727,GET /loans/overdue,200,OK,REST readers 1-74,text,true,,21305,155,9,9,http://127.0.0.1:7070/loans/overdue,83726,0,0
+1796247042897,86818,GET /loans/overdue,200,OK,REST readers 1-98,text,true,,21305,155,8,8,http://127.0.0.1:7070/loans/overdue,86818,0,0
+1796247048563,81160,GET /loans/overdue,200,OK,REST readers 1-51,text,true,,21305,155,7,7,http://127.0.0.1:7070/loans/overdue,81159,0,0
+1796247044143,85602,GET /loans/overdue,200,OK,REST readers 1-21,text,true,,21305,155,6,6,http://127.0.0.1:7070/loans/overdue,85601,0,0
+1796247043472,86289,GET /loans/overdue,200,OK,REST readers 1-90,text,true,,21305,155,5,5,http://127.0.0.1:7070/loans/overdue,86289,0,0
+1796247043515,86264,GET /loans/overdue,200,OK,REST readers 1-42,text,true,,21305,155,4,4,http://127.0.0.1:7070/loans/overdue,86264,0,0
+1796247046194,83599,GET /loans/overdue,200,OK,REST readers 1-65,text,true,,21305,155,3,3,http://127.0.0.1:7070/loans/overdue,83599,0,0
+1796247043632,86168,GET /loans/overdue,200,OK,REST readers 1-68,text,true,,21305,155,2,2,http://127.0.0.1:7070/loans/overdue,86167,0,0
+1796247045957,83845,GET /loans/overdue,200,OK,REST readers 1-97,text,true,,21305,155,1,1,http://127.0.0.1:7070/loans/overdue,83844,0,0

@@ -1,0 +1,54 @@
+This is ApacheBench, Version 2.3 <$Revision$>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+Completed 200 requests
+Completed 400 requests
+Completed 600 requests
+Completed 800 requests
+Completed 1000 requests
+Completed 1200 requests
+Completed 1400 requests
+Completed 1600 requests
+Completed 1800 requests
+Completed 2000 requests
+Finished 2000 requests
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            7070
+
+Document Path:          /books
+Document Length:        82888 bytes
+
+Concurrency Level:      10
+Time taken for tests:   179.901 seconds
+Complete requests:      2000
+Failed requests:        0
+Keep-Alive requests:    0
+Total transferred:      166000000 bytes
+HTML transferred:       165776000 bytes
+Requests per second:    11.12 [#/sec] (mean)
+Time per request:       899.507 [ms] (mean)
+Time per request:       89.951 [ms] (mean, across all concurrent requests)
+Transfer rate:          901.10 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.5      0       2
+Processing:    53  898 112.3    924    1184
+Waiting:       44  890 112.8    916    1174
+Total:         54  898 112.3    925    1184
+
+Percentage of the requests served within a certain time (ms)
+  50%    925
+  66%    954
+  75%    970
+  80%    982
+  90%   1006
+  95%   1028
+  98%   1053
+  99%   1083
+ 100%   1184 (longest request)
