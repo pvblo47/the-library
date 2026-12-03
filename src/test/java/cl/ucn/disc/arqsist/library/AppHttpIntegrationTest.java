@@ -112,15 +112,17 @@ class AppHttpIntegrationTest {
     }
 
     /**
-     * Catalog and membership routes retain their successful list and create formats.
+     * The paginated catalog reports persisted books while book and member routes remain usable.
      *
      * @throws Exception if an HTTP request or JSON parsing fails
      */
     @Test
     void catalogAndMemberRoutesKeepTheirResponses() throws Exception {
-        JsonNode books = json(request("GET", "/books", null), 200);
+        JsonNode page = json(request("GET", "/books", null), 200);
+        JsonNode books = page.get("items");
         assertTrue(books.isArray());
         assertEquals(1, books.size());
+        assertEquals(1, page.get("total").asLong());
         assertEquals(book.getId(), books.get(0).get("id").asInt());
         assertEquals("Refactoring", books.get(0).get("title").asText());
         assertEquals(book.getId(), json(request("GET", "/books/" + book.getId(), null), 200).get("id").asInt());
@@ -128,7 +130,9 @@ class AppHttpIntegrationTest {
         JsonNode createdBook = json(request("POST", "/books",
                 "{\"title\":\"HTTP Book\",\"author\":\"Test Author\",\"isbn\":\"test-isbn\",\"totalCopies\":3}"), 200);
         assertEquals(3, createdBook.get("availableCopies").asInt());
-        assertEquals(2, json(request("GET", "/books", null), 200).size());
+        JsonNode updatedPage = json(request("GET", "/books", null), 200);
+        assertEquals(2, updatedPage.get("items").size());
+        assertEquals(2, updatedPage.get("total").asLong());
 
         assertEquals(2, json(request("GET", "/members", null), 200).size());
         JsonNode createdMember = json(request("POST", "/members",

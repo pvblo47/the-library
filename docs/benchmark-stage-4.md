@@ -2,7 +2,7 @@
 
 ## 1. Objective and hypothesis
 
-Establish how the current REST application serves GET /books as concurrency rises. Measure throughput, tail latency, response size, and errors before selecting a technique. The improvement hypothesis will follow the baseline.
+Establish how the REST application serves GET /books as concurrency rises. Measure throughput, tail latency, response size, and errors. Use the baseline to test the pagination hypothesis in section 6.
 
 ## 2. Environment
 
@@ -81,7 +81,7 @@ Excluded attempts:
 
 ## 6. Technique and configuration
 
-Pending technique selection.
+The baseline JMeter row for GET /books at concurrency 50 recorded 7,537.2 ms median p95 and 83,057 mean received bytes per response. Pagination bounds the number of books read from SQLite and serialized for each response. GET /books now returns up to 20 books by default, ordered by ID, with the page metadata and total catalog count. The hypothesis is that the median p95 at concurrency 50 will fall by at least 20% to 6,029.76 ms or less. The reduction must also exceed the measured run spread. Report throughput and received bytes alongside p95 in the after series.
 
 ## 7. After results
 

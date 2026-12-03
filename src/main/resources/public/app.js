@@ -110,7 +110,9 @@ class LibraryApp {
     }
 
     async loadBooks() {
-        this.books = await Api.get('/books');
+        const page = await Api.get('/books?page=1&size=100');
+        this.books = page.items;
+        this.bookTotal = page.total;
         document.getElementById('books-body').innerHTML = this.books.length
             ? this.books.map((b) => `
                 <tr>
@@ -192,7 +194,7 @@ class LibraryApp {
     }
 
     updateStats() {
-        document.getElementById('stat-books').textContent = this.books.length;
+        document.getElementById('stat-books').textContent = this.bookTotal ?? this.books.length;
         document.getElementById('stat-members').textContent = this.members.length;
         document.getElementById('stat-loans').textContent = this.loans.filter((l) => !l.returned).length;
         document.getElementById('stat-overdue').textContent = this.loans.filter((l) => isOverdue(l)).length;

@@ -103,7 +103,7 @@ and members.
 
 | Method | Path                         | Description                                     |
 |--------|------------------------------|-------------------------------------------------|
-| GET    | `/books`                     | List all books                                  |
+| GET    | `/books?page=1&size=20`      | List a page of books in ascending ID order       |
 | POST   | `/books`                     | Add a book `{title, author, isbn, totalCopies}` |
 | GET    | `/books/{id}`                | Get one book                                    |
 | GET    | `/members`                   | List all members                                |
@@ -179,6 +179,15 @@ Start the app with `./gradlew run`. Then run the client in a second terminal:
 ./gradlew runClient
 ./gradlew runClient --args="1 2"
 ```
+
+## Performance
+
+`GET /books` returns `items`, `page`, `size`, and `total`. The defaults are page 1 and 20 books per page.
+Requests accept page sizes from 1 to 100. Invalid numbers or ranges return HTTP 400. A page past the end returns
+an empty `items` array and the full catalog `total`. The browser displays the first 100 books and shows the full
+catalog count.
+
+The benchmark setup, workload, and baseline results are in the [REST API performance report](docs/benchmark-stage-4.md).
 
 ## Build & tests
 
