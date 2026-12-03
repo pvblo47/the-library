@@ -22,6 +22,8 @@ Establish how the REST application serves GET /books as concurrency rises. Measu
 | Server build | Installed distribution from commit `9b78c06` |
 | Session | 2026-12-02T17:40:01-03:00 through 2026-12-02T18:48:25-03:00 (America/Santiago) |
 
+The after session used commit `a071138` from 2026-12-03T01:46:24-03:00 through 2026-12-03T02:15:19-03:00 (America/Santiago). It ran on the same Windows build, CPU, and tool versions. Available memory was 2.81 GiB before the after session versus 3.51 GiB before the baseline. Each server JVM again used `-Xms512m -Xmx512m`.
+
 ## 3. Dataset
 
 SQLite contained 5,000 open loans, including 1,000 overdue on the measurement date. All 10,000 CSV IDs matched the persisted book IDs. The fixture, plan, CSV, installed application JAR, and demo database retained their hashes throughout the measurements.
@@ -85,23 +87,74 @@ The baseline JMeter row for GET /books at concurrency 50 recorded 7,537.2 ms med
 
 ## 7. After results
 
-Pending the after measurements.
+The after session verified the fixture, CSV, and plan hashes against the baseline and ran the same workload against the default page. The installed after JAR SHA-256 is `1c7ca92b90400b5d4b8814b4aea91c20d3f8db4a40471f17a6ac51849afc882b`. Both database hashes were verified again at the end. The last server cleanup returned a nonzero status after the samples were saved. An independent check confirmed the JVM had exited and both ports were free.
+
+Each complete row gives minimum / median / maximum across three error-free runs.
+
+### JMeter GET /books
+
+| Concurrency | Valid runs | Requests/s | p50 (ms) | p95 (ms) | p99 (ms) | Mean received bytes | Error rate (%) |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 3/3 | 2.25 / 3.47 / 3.64 | 2 / 2 / 3 | 4 / 5 / 8.3 | 10.52 / 16 / 73.4 | 463 / 463 / 463 | 0 / 0 / 0 |
+| 10 | 3/3 | 1.27 / 1.31 / 1.32 | 8.5 / 10 / 10 | 87 / 92 / 92 | 87 / 92 / 92 | 463 / 463 / 463 | 0 / 0 / 0 |
+| 50 | 3/3 | 1.7 / 2.04 / 2.08 | 142.5 / 160 / 203.5 | 441.75 / 789.75 / 798.6 | 479.99 / 815.99 / 1,175.75 | 463 / 463 / 463 | 0 / 0 / 0 |
+| 100 | 0/3 | — | — | — | — | — | — |
+
+### Apache Bench GET /books
+
+| Concurrency | Valid runs | Requests/s | p50 (ms) | p95 (ms) | p99 (ms) | Response body bytes | Error rate (%) |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 3/3 | 446.02 / 507.52 / 687.35 | 2 / 2 / 2 | 2 / 3 / 4 | 3 / 9 / 11 | 330 / 330 / 330 | 0 / 0 / 0 |
+| 10 | 3/3 | 771.99 / 913.09 / 1,081.15 | 2 / 2 / 4 | 50 / 53 / 62 | 87 / 91 / 116 | 330 / 330 / 330 | 0 / 0 / 0 |
+| 50 | 3/3 | 273.37 / 359.6 / 542 | 2 / 4 / 8 | 78 / 190 / 418 | 2,715 / 3,288 / 3,900 | 330 / 330 / 330 | 0 / 0 / 0 |
+| 100 | 3/3 | 466.13 / 500.76 / 704.25 | 20 / 35 / 88 | 546 / 556 / 571 | 2,073 / 2,080 / 3,399 | 330 / 330 / 330 | 0 / 0 / 0 |
+
+Excluded attempts and warm-ups with errors:
+
+- Concurrency 100, jmeter-warmup. 4,486 of 4,832 samples failed with connection refusals (92.84%). [console.txt](bench/after/excluded/c100-jmeter-warmup/console.txt), [warmup-c100.jtl](bench/after/excluded/c100-jmeter-warmup/warmup-c100.jtl)
+- Concurrency 100, jmeter-1-attempt1. 8,124 of 8,448 samples failed with connection refusals (96.16%). [console.txt](bench/after/excluded/c100-jmeter-1-attempt1/console.txt), [results-c100-run1.jtl](bench/after/excluded/c100-jmeter-1-attempt1/results-c100-run1.jtl)
+- Concurrency 100, jmeter-1-attempt2. 5,563 of 5,908 samples failed with connection refusals (94.16%). [console.txt](bench/after/excluded/c100-jmeter-1-attempt2/console.txt), [results-c100-run1.jtl](bench/after/excluded/c100-jmeter-1-attempt2/results-c100-run1.jtl)
+- Concurrency 100, jmeter-1-attempt3. 3,859 of 4,164 samples failed with connection refusals (92.68%). [console.txt](bench/after/excluded/c100-jmeter-1-attempt3/console.txt), [results-c100-run1.jtl](bench/after/excluded/c100-jmeter-1-attempt3/results-c100-run1.jtl)
 
 ## 8. Comparison
 
-Pending the after measurements and the throughput and p95 charts.
+At 50 threads, median p95 changed from 7,537.2 ms to 789.75 ms. The difference was 6,747.45 ms, or 89.52%. The baseline spread was 553 ms. The after spread was 356.85 ms. The reduction meets both acceptance criteria. At the same concurrency, median throughput changed from 1.67 to 2.04 requests/s and mean received bytes fell from 83,057 to 463 per response.
+
+### JMeter medians
+
+| Concurrency | RPS before | RPS after | p95 before (ms) | p95 after (ms) | Mean received bytes before | Mean received bytes after |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 3.19 | 3.47 | 76 | 5 | 83,057 | 463 |
+| 10 | 1.21 | 1.31 | 1,550 | 92 | 83,057 | 463 |
+| 50 | 1.67 | 2.04 | 7,537.2 | 789.75 | 83,057 | 463 |
+| 100 | — | — | — | — | — | — |
+
+### Apache Bench medians
+
+| Concurrency | RPS before | RPS after | p95 before (ms) | p95 after (ms) | Response body bytes before | Response body bytes after |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 18.4 | 507.52 | 71 | 3 | 82,888 | 330 |
+| 10 | 10.99 | 913.09 | 1,028 | 53 | 82,888 | 330 |
+| 50 | 9.3 | 359.6 | 6,036 | 190 | 82,888 | 330 |
+| 100 | 7.94 | 500.76 | 17,541 | 556 | 82,888 | 330 |
+
+![JMeter throughput before and after pagination](bench/after/jmeter-throughput.png)
+
+![JMeter p95 latency before and after pagination](bench/after/jmeter-p95.png)
+
+The charts show medians and minimum-to-maximum ranges for levels with three valid runs. The JMeter baseline is incomplete at 100 threads, so there is no paired comparison there.
 
 ## 9. Threats to validity
 
 - The load generators and service share one host. CPU and memory contention can affect latency at higher concurrency.
-- Available RAM before the run was below the PDF’s 4 GB prerequisite. Other desktop activity was not controlled during the session.
+- Available RAM was below the PDF’s 4 GB prerequisite in both sessions and lower in the after session. Other desktop activity was not controlled.
 - The OS file cache could persist across levels. Load generation and previous requests can change JIT and cache state.
 - Apache Bench sends one endpoint repeatedly. JMeter mixes four samplers. Compare each tool with its own after measurements using the same request mix and byte definition.
 - Overdue responses depend on the application date. Reuse the hashed fixture and check its overdue count before measuring again.
 
 ## 10. Conclusion
 
-The baseline records the valid runs and identifies the remaining concurrency-100 measurement gap. The effect of an improvement will be evaluated after the second series.
+Pagination met both latency criteria at the primary comparison level. The JMeter comparison covers 1, 10, and 50 threads. At 100 threads, both series remain incomplete under the required zero ramp-up.
 
 ## Appendix: raw evidence
 
@@ -114,3 +167,12 @@ The baseline records the valid runs and identifies the remaining concurrency-100
 
 The concurrency-100 diagnostic JTL files are in [excluded attempts](bench/baseline/excluded/).
 [JMeter plan](bench/library.jmx) and [fixture book IDs](bench/book-ids.csv).
+
+### After evidence
+
+| Concurrency | Apache Bench output | JMeter JTL | JMeter dashboard |
+| ---: | --- | --- | --- |
+| 1 | [Run 1](bench/after/ab-books-c1-run1.txt), [Run 2](bench/after/ab-books-c1-run2.txt), [Run 3](bench/after/ab-books-c1-run3.txt) | [Run 1](bench/after/results-c1-run1.jtl), [Run 2](bench/after/results-c1-run2.jtl), [Run 3](bench/after/results-c1-run3.jtl) | [Run 1](bench/after/report-c1-run1/index.html), [Run 2](bench/after/report-c1-run2/index.html), [Run 3](bench/after/report-c1-run3/index.html) |
+| 10 | [Run 1](bench/after/ab-books-c10-run1.txt), [Run 2](bench/after/ab-books-c10-run2.txt), [Run 3](bench/after/ab-books-c10-run3.txt) | [Run 1](bench/after/results-c10-run1.jtl), [Run 2](bench/after/results-c10-run2.jtl), [Run 3](bench/after/results-c10-run3.jtl) | [Run 1](bench/after/report-c10-run1/index.html), [Run 2](bench/after/report-c10-run2/index.html), [Run 3](bench/after/report-c10-run3/index.html) |
+| 50 | [Run 1](bench/after/ab-books-c50-run1.txt), [Run 2](bench/after/ab-books-c50-run2.txt), [Run 3](bench/after/ab-books-c50-run3.txt) | [Run 1](bench/after/results-c50-run1.jtl), [Run 2](bench/after/results-c50-run2.jtl), [Run 3](bench/after/results-c50-run3.jtl) | [Run 1](bench/after/report-c50-run1/index.html), [Run 2](bench/after/report-c50-run2/index.html), [Run 3](bench/after/report-c50-run3/index.html) |
+| 100 | [Run 1](bench/after/ab-books-c100-run1.txt), [Run 2](bench/after/ab-books-c100-run2.txt), [Run 3](bench/after/ab-books-c100-run3.txt) | No valid runs | No valid runs |
