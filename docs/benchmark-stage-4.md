@@ -156,6 +156,13 @@ The charts show medians and minimum-to-maximum ranges for levels with three vali
 
 Pagination met both latency criteria at the primary comparison level. The JMeter comparison covers 1, 10, and 50 threads. At 100 threads, both series remain incomplete under the required zero ramp-up.
 
+### Architecture error status
+
+- **Error 19 — No performance baseline (partially addressed).** Apache Bench has three valid baseline runs at every level. JMeter has three at 1, 10, and 50 threads. The required protocol remains incomplete because JMeter produced zero valid runs at 100 threads in both series. [Baseline results](#5-baseline-results) · [After results](#7-after-results)
+- **Error 20 — Unbounded result set (fixed).** `GET /books` orders books by ID and applies the limit and offset in SQLite. The focused HTTP test checks the default page, ordered results, empty pages, and invalid parameters. [SQL pagination](../src/main/java/cl/ucn/disc/arqsist/library/dao/OrmLiteBookDao.java#L28) · [BookPaginationTest](../src/test/java/cl/ucn/disc/arqsist/library/BookPaginationTest.java#L34)
+- **Error 21 — No response compression (not reproduced).** The baseline pilot received `Content-Encoding: gzip` from `GET /books` when it requested gzip. [Pilot gzip check](prompts-stage-4.md#increment-2---apache-bench-ladder-and-jmeter-pilot)
+- **Error 22 — No read cache (open).** Pagination was the only technique added. Each catalog page request still queries SQLite for the count and page contents. [BookService.listPage](../src/main/java/cl/ucn/disc/arqsist/library/service/BookService.java#L45)
+
 ## Appendix: raw evidence
 
 | Concurrency | Apache Bench output | JMeter JTL | JMeter dashboard |
