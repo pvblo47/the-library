@@ -1,0 +1,14 @@
+build/
+.gradle/
+.git/
+.idea/
+docs/
+**/*.db
+**/*.db-*
+**/*.sqlite
+**/*.sqlite-*
+**/*.sqlite3
+**/*.sqlite3-*
+Dockerfile
+docker-compose.yaml
+.dockerignore
