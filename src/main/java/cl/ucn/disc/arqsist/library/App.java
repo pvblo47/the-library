@@ -59,14 +59,24 @@ public final class App {
     }
 
     /**
-     * Starts the member gRPC server on loopback and the REST server on port 7070.
+     * Starts REST on port 7070 and gRPC on GRPC_BIND_HOST (loopback by default).
+     * DB_PATH selects the SQLite file. When absent, the Stage 4 DB_URL
+     * setting takes precedence over the default database.db file.
      *
      * @param args command-line arguments, not used
      * @throws Exception if database initialization or server startup fails
      */
     public static void main(String[] args) throws Exception {
-        String jdbcUrl = System.getenv().getOrDefault("DB_URL", "jdbc:sqlite:database.db");
-        log.info("Opening database at {}", jdbcUrl);
+        String path = System.getenv("DB_PATH");
+        String jdbcUrl = path == null
+                ? System.getenv().getOrDefault("DB_URL", "jdbc:sqlite:database.db")
+                : "jdbc:sqlite:" + path;
+        String bindHost = System.getenv().getOrDefault("GRPC_BIND_HOST", MemberGrpcService.HOST);
+        // JDBC options may contain credentials. Log only the SQLite file path.
+        String databasePath = jdbcUrl.startsWith("jdbc:sqlite:")
+                ? jdbcUrl.substring("jdbc:sqlite:".length()).split("[?#]", 2)[0]
+                : "[configured database]";
+        log.info("Opening database at {}", databasePath);
         Database db = new Database(jdbcUrl);
         log.info("Seeding empty database tables");
         db.seedIfEmpty();
@@ -74,9 +84,9 @@ public final class App {
         Clock clock = Clock.system(ZoneId.of("America/Santiago"));
         Components components = wire(db, clock);
         Javalin app = components.web();
-        log.info("starting the member gRPC server on {}:{}", MemberGrpcService.HOST, MemberGrpcService.PORT);
+        log.info("starting the member gRPC server on {}:{}", bindHost, MemberGrpcService.PORT);
         Server memberServer = NettyServerBuilder
-                .forAddress(new InetSocketAddress(MemberGrpcService.HOST, MemberGrpcService.PORT))
+                .forAddress(new InetSocketAddress(bindHost, MemberGrpcService.PORT))
                 .addService(new MemberGrpcService(components.members()))
                 .build()
                 .start();

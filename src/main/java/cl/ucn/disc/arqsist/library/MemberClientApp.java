@@ -18,14 +18,16 @@ public final class MemberClientApp {
      */
     private static final Logger log = LoggerFactory.getLogger(MemberClientApp.class);
     /**
-     * List all members and the members given as arguments.
+     * Lists members from GRPC_TARGET_HOST (loopback by default), then looks up the requested IDs.
      * Exit with code 1 when a call fails.
      *
      * @param args the member IDs to read
      */
     public static void main(String[] args) {
+        String targetHost = System.getenv().getOrDefault("GRPC_TARGET_HOST", MemberGrpcService.HOST);
+        log.info("Connecting to the member gRPC server at {}:{}", targetHost, MemberGrpcService.PORT);
         // try-with-resources closes the channel before a catch block runs.
-        try (MemberClient client = new MemberClient(MemberGrpcService.HOST, MemberGrpcService.PORT)) {
+        try (MemberClient client = new MemberClient(targetHost, MemberGrpcService.PORT)) {
             // List every member that the server has.
             for (Member member : client.findAll()) {
                 log.info("member {}: {} <{}>", member.getId(), member.getName(), member.getEmail());
