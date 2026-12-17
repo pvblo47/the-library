@@ -156,7 +156,7 @@ curl -X POST http://localhost:7070/reservations/1/fulfill
 
 ## gRPC API
 
-The member module is also a gRPC service. The contract is `src/main/proto/member.proto`. The server binds to
+The member module is also a gRPC service. The contract is `src/main/proto/member.proto`. By default, the server binds to
 `127.0.0.1:50051` at startup. The browser keeps using REST. `MemberClientApp` is an example gRPC client.
 
 | RPC              | Request                 | Reply              |
@@ -170,8 +170,8 @@ The member module is also a gRPC service. The contract is `src/main/proto/member
 Results are ordered by member ID ascending. The characters `%` and `_` are literal characters.
 A query with no matches returns an empty list. An empty or whitespace-only query returns `INVALID_ARGUMENT`.
 
-A missing member gives the gRPC status `NOT_FOUND`. The server uses plaintext without TLS or authentication and accepts
-connections from the local host only.
+A missing member gives the gRPC status `NOT_FOUND`. The server uses plaintext without TLS or authentication.
+The default loopback address accepts connections from the local host only.
 
 Start the app with `./gradlew run`. Then run the client in a second terminal:
 
@@ -179,6 +179,76 @@ Start the app with `./gradlew run`. Then run the client in a second terminal:
 ./gradlew runClient
 ./gradlew runClient --args="1 2"
 ```
+
+## Docker
+
+### Start the application
+
+From the project root, build the image and start the server in the background.
+
+```bash
+docker compose up -d --build
+```
+
+Open [http://localhost:7070](http://localhost:7070) in your browser.
+To see the server logs, run this command.
+
+```bash
+docker compose logs library
+```
+
+### Run the gRPC client
+
+The `member-client` service belongs to the `tools` profile.
+It does not start automatically.
+Run the client to list all members.
+
+```bash
+docker compose run --rm member-client
+```
+
+To list all members and then show members 1 and 2 again, supply their IDs.
+
+```bash
+docker compose run --rm member-client 1 2
+```
+
+### Stop the application and manage data
+
+SQLite stores the database at `/data/database.db` in the server container.
+Compose mounts the named volume `library-data` at `/data`.
+Stop the application and keep the volume for the next start.
+
+```bash
+docker compose down
+```
+
+**Warning:** `docker compose down -v` deletes the volume and its database.
+Use this command only to discard all stored data.
+
+### Environment variables
+
+| Variable | Application default | Docker Compose value |
+| --- | --- | --- |
+| `DB_PATH` | `database.db` | `/data/database.db` |
+| `GRPC_BIND_HOST` | `127.0.0.1` | `0.0.0.0` |
+| `GRPC_TARGET_HOST` | `127.0.0.1` | `library` |
+
+For compatibility with Stage 4, the server reads the JDBC URL from `DB_URL` only when `DB_PATH` is unset.
+The Docker image sets `DB_PATH`, so it takes precedence over `DB_URL`.
+
+### Image size
+
+During B2, `docker image ls library:stage5` reported 489 MB of disk usage on Docker Engine 29.4.3.
+This total includes 142 MB of compressed content and approximately 347 MB of uncompressed layers.
+The image exceeds the 400 MB limit, so acceptance case 12 remains unmet.
+
+### gRPC security
+
+The server listens on `0.0.0.0:50051` inside the container.
+The client connects to `library:50051` on the Compose network.
+The gRPC service has no TLS or authentication.
+To prevent direct access from remote hosts, Compose publishes the port only on the host loopback address, `127.0.0.1:50051`.
 
 ## Performance
 
